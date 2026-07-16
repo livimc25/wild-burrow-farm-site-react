@@ -3,9 +3,10 @@ interface ProductCardProperties {
   name: string;
   description: string;
   price: string;
+  available: boolean;
 }
 
-function ProductCard({ image, name, description, price }: ProductCardProperties) {
+function ProductCard({ image, name, description, price, available }: ProductCardProperties) {
     return (
         <div className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition flex flex-col">
             <img src={image} alt={name} className="w-full h-48 object-cover" />
